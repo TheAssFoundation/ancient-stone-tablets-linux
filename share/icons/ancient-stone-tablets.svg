@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1f4d33"/>
+      <stop offset="1" stop-color="#0b2417"/>
+    </linearGradient>
+    <linearGradient id="stone" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b9b3a2"/>
+      <stop offset="0.55" stop-color="#8f8a7b"/>
+      <stop offset="1" stop-color="#6a6659"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffe89a"/>
+      <stop offset="1" stop-color="#c9912a"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="44" fill="url(#bg)"/>
+  <rect x="8" y="8" width="240" height="240" rx="44" fill="none" stroke="#e8c460" stroke-width="5"/>
+  <!-- stone tablet -->
+  <path d="M70 226 V92 Q70 38 128 38 Q186 38 186 92 V226 Z" fill="#3c392f" transform="translate(5 5)" opacity="0.55"/>
+  <path d="M70 226 V92 Q70 38 128 38 Q186 38 186 92 V226 Z" fill="url(#stone)" stroke="#4a473c" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M82 216 V94 Q82 50 128 50 Q174 50 174 94 V216" fill="none" stroke="#d7d2c2" stroke-width="2.5" opacity="0.55"/>
+  <!-- golden crest -->
+  <g fill="url(#gold)" stroke="#7a5512" stroke-width="2.5" stroke-linejoin="round">
+    <path d="M128 66 L147 99 H109 Z"/>
+    <path d="M109 99 L128 132 H90 Z"/>
+    <path d="M147 99 L166 132 H128 Z"/>
+  </g>
+  <!-- engraved lines -->
+  <g stroke="#4f4b40" stroke-width="5" stroke-linecap="round" opacity="0.85">
+    <path d="M94 152 H128 M140 152 H162"/>
+    <path d="M94 170 H112 M124 170 H162"/>
+    <path d="M94 188 H140 M152 188 H162"/>
+    <path d="M94 206 H120 M132 206 H152"/>
+  </g>
+  <!-- crack -->
+  <path d="M186 118 L170 128 L176 142 L160 150" fill="none" stroke="#4a473c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

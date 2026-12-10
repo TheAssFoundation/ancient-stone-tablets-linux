@@ -1,0 +1,18 @@
+[Desktop Entry]
+Type=Application
+Version=1.5
+Name=The Legend of Zelda: Ancient Stone Tablets
+GenericName=Action Adventure Game
+Comment=BS The Legend of Zelda: Ancient Stone Tablets - all four chapters with the English MSU-1 broadcast dub
+Exec=@PREFIX@/bin/ancient-stone-tablets
+Icon=ancient-stone-tablets
+Terminal=false
+Categories=Game;AdventureGame;ActionGame;
+Keywords=Zelda;BS Zelda;Satellaview;Stone Tablets;
+StartupNotify=true
+StartupWMClass=ancient-stone-tablets
+Actions=ChapterSelect;
+
+[Desktop Action ChapterSelect]
+Name=Chapter Select and Options
+Exec=@PREFIX@/bin/ancient-stone-tablets --menu

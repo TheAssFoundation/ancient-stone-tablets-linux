@@ -1,0 +1,10 @@
+.install-work/
+__pycache__/
+*.pyc
+*.sfc
+*.smc
+*.msu
+*.pcm
+*.7z
+*.zip
+*.ips
