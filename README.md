@@ -48,7 +48,7 @@ it on that basis and says it will remove it if Nintendo asks.
 ## Install
 
 ```sh
-git clone https://github.com/LucipurrsDad/ancient-stone-tablets-linux
+git clone https://github.com/TheAssFoundation/ancient-stone-tablets-linux
 cd ancient-stone-tablets-linux
 ./install.sh                      # installs to ~/Games/AncientStoneTablets
 ./install.sh --prefix /some/dir   # or somewhere else
